@@ -3,8 +3,8 @@ Document of TinyLara
 
 ### Overview
 
-* [Router](#Router)
-* [View](#View)
+* [Router](#router)
+* [View](#view)
 
 ### Router
 
