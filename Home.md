@@ -31,8 +31,15 @@ Route::any('foo', function() {
 
 You can just return `View::make('foo')`:
 
+app/controllers/HomeController:
 ```php
 return View::make('home')->with('article',Article::first())
                           ->withTitle('TinyLara :-D')
                           ->withFooBar('foo_bar');
+```
+
+app/views/home.php:
+```php
+<?php echo $title ?>
+<?php echo $foo_bar ?>
 ```
