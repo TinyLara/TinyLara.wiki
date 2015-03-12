@@ -1,7 +1,25 @@
 Document of TinyLara
 --
 
-### Overview
+## Install
+
+Download it:
+```bash
+git clone https://github.com/TinyLara/TinyLara
+cd TinyLara
+```
+
+Install dependences:
+```bash
+composer install
+```
+
+Run it:
+```bash
+cd public && php -S 127.0.0.1:3000
+```
+
+## Overview
 
 * [Router](#router)
 * [View](#view)
@@ -27,6 +45,8 @@ Route::any('foo', function() {
 });
 ```
 
+> [Router documentation]()https://github.com/TinyLara/TinyLara/wiki/Router
+
 ### View
 
 You can just return `View::make('foo')`:
@@ -43,3 +63,5 @@ return View::make('home')->with('article',Article::first())
 <?php echo $title ?>
 <?php echo $foo_bar ?>
 ```
+
+> [View documentation](https://github.com/TinyLara/TinyLara/wiki/View)
