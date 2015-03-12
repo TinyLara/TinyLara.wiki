@@ -8,7 +8,7 @@ Document of TinyLara
 
 ### Router
 
-Router supports GET / POST / ANY:
+Router supports GET / POST / ANY, `config/routes.php`:
 
 ```php
 // GET homepage
@@ -31,14 +31,14 @@ Route::any('foo', function() {
 
 You can just return `View::make('foo')`:
 
-app/controllers/HomeController:
+`app/controllers/HomeController.php`:
 ```php
 return View::make('home')->with('article',Article::first())
                           ->withTitle('TinyLara :-D')
                           ->withFooBar('foo_bar');
 ```
 
-app/views/home.php:
+`app/views/home.php`:
 ```php
 <?php echo $title ?>
 <?php echo $foo_bar ?>
