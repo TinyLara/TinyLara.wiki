@@ -45,7 +45,7 @@ Route::any('foo', function() {
 });
 ```
 
-> [Router documentation]()https://github.com/TinyLara/TinyLara/wiki/Router
+> [Router documentation](https://github.com/TinyLara/TinyLara/wiki/Router)
 
 ### View
 
