@@ -8,9 +8,11 @@ Document of TinyLara
 
 ### Router
 
-Router of TinyLara supports GET / POST / ANY:
+Router supports GET / POST / ANY:
 
 ```php
+// GET homepage
+Route::get('/', 'HomeController@index');
 // GET
 Route::get('foo', function() {
   echo "GET Foo!";
