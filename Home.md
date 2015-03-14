@@ -4,8 +4,8 @@ Document of TinyLara
 ## Overview
 
 * [Install](#install)
-* [Router](#router)
-* [View](#view)
+* [Router](#routing)
+* [View](#views)
 
 ### Install
 
@@ -25,9 +25,9 @@ Run it:
 cd public && php -S 127.0.0.1:3000
 ```
 
-### Router
+### Routing
 
-Router supports GET / POST / ANY, `config/routes.php`:
+You will define all of the routes for your application in the `config/routes.php` file:
 
 ```php
 // GET homepage
@@ -46,9 +46,9 @@ Route::any('foo', function() {
 });
 ```
 
-> [Router documentation](https://github.com/TinyLara/TinyLara/wiki/Router)
+> [Routing documentation](https://github.com/TinyLara/TinyLara/wiki/Routing)
 
-### View
+### Views
 
 You can just return `View::make('foo')`:
 
@@ -65,4 +65,4 @@ return View::make('home')->with('article',Article::first())
 <?php echo $foo_bar ?>
 ```
 
-> [View documentation](https://github.com/TinyLara/TinyLara/wiki/View)
+> [Views documentation](https://github.com/TinyLara/TinyLara/wiki/Views)
