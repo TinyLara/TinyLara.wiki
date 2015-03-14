@@ -1,7 +1,13 @@
 Document of TinyLara
 --
 
-## Install
+## Overview
+
+* [Install](#install)
+* [Router](#router)
+* [View](#view)
+
+### Install
 
 Download it:
 ```bash
@@ -18,11 +24,6 @@ Run it:
 ```bash
 cd public && php -S 127.0.0.1:3000
 ```
-
-## Overview
-
-* [Router](#router)
-* [View](#view)
 
 ### Router
 
