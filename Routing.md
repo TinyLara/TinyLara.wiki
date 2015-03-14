@@ -1,4 +1,4 @@
-You will define most of the routes for your application in the `config/routes.php` file. And a basic route accept a URI and a Closure(or a 'Controller@method' String):
+You will define all of the routes for your application in the `config/routes.php` file. A basic route accept a URI and a Closure(or a 'Controller@method' String):
 
 ###Basic GET Route:
 ```php
