@@ -6,6 +6,7 @@ Document of TinyLara
 * [Install](#install)
 * [Router](#routing)
 * [View](#views)
+* [Validation](#Validation)
 
 ### Install
 
@@ -66,3 +67,19 @@ return View::make('home')->with('article',Article::first())
 ```
 
 > [Views documentation](https://github.com/TinyLara/TinyLara/wiki/Views)
+
+### Validation
+
+```php
+$data = ['title'=>'你是谁？?', 'email'=>'1@baiducom'];
+$validator = $this->validate($data, [
+  'title' => 'required|min:3|max:4',
+  'email' => 'required|email',
+]);
+if ( !$validator->success ) {
+  foreach ($validator->errors as $error) {
+    echo $error.'<br>';
+  }
+}
+```
+> [Validation documentation](https://github.com/TinyLara/TinyLara/wiki/Validation)
