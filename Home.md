@@ -6,7 +6,7 @@ Document of TinyLara
 * [Install](#install)
 * [Router](#routing)
 * [View](#views)
-* [Validation](#Validation)
+* [Validation](#validation)
 
 ### Install
 
