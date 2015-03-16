@@ -1,13 +1,10 @@
 ### Example
 ```php
-$data = ['title'=>'你', 'email'=>'1@baiducom'];
-$rules = [
-  'title' => 'required|min:3|max:255',
+$data = ['title'=>'你是谁？?', 'email'=>'1@baiducom'];
+$validator = $this->validate($data, [
+  'title' => 'required|min:3|max:4',
   'email' => 'required|email',
-];
-
-$validator = new \TinyLara\TinyValidator\TinyValidator($data, $rules);
-
+]);
 if ( !$validator->success ) {
   foreach ($validator->errors as $error) {
     echo $error.'<br>';
