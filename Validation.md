@@ -18,3 +18,5 @@ if ( !$validator->success ) {
 2. email
 3. min:6
 4. max:128
+5. numeric
+6. integer
