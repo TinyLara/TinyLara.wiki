@@ -18,3 +18,16 @@ Route::post('foo/bar', 'FooController@bar');
 // GET or POST
 Route::any('foo/bar', 'FooController@bar');
 ```
+
+### Route filter
+
+```php
+
+Route::filter(function() {
+  return isset($_GET['token']) && $_GET['token'] == 1;
+}, function(){
+  Route::any('bar', function() {
+    echo "Bar!<br>Filter Success!";
+  });
+});
+```
